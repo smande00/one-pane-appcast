@@ -3,18 +3,18 @@
   <channel>
     <title>OnePane Stable Updates</title>
     <item>
-      <title>OnePane 0.9.39</title>
-      <pubDate>Sat, 07 Nov 2026 14:19:32 +0000</pubDate>
-      <sparkle:version>68</sparkle:version>
-      <sparkle:shortVersionString>0.9.39</sparkle:shortVersionString>
+      <title>OnePane 0.9.40</title>
+      <pubDate>Thu, 19 Nov 2026 16:37:29 +0000</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.9.40</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description sparkle:format="plain-text">A trusted OnePane update is available.</description>
       <enclosure
-        url="https://api.github.com/repos/smande00/one-pane/releases/assets/720908208"
-        length="13050185"
+        url="https://api.github.com/repos/smande00/one-pane/releases/assets/768437933"
+        length="13056439"
         type="application/octet-stream"
-        sparkle:edSignature="9Kqsa64s167et+XWpHTOa6wH8ZloGBS+iNY7BBq7kBILEUak+kuYMLv7Oz67B0r3ONaernvsmyBNKQ4M6+cGCQ==" />
+        sparkle:edSignature="zU5lobl8v1yXR8w0rB2LQ5hpdcwKlefHZGypr3zBUpyO6eFqGpFk1Fbqo+IG2+dTl31wFVa6Fk9Vjl6kkWKYAg==" />
     </item>
   </channel>
 </rss>
